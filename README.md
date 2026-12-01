@@ -44,6 +44,17 @@ through open-source hardware and software.
 <br>
 <br>
 
+## Technologies
+
+- **Embedded Systems:** ESP32 · ESP-IDF · Arduino
+- **Programming:** C · C++ · Python
+- **Navigation:** GPS/GNSS · OpenStreetMap
+- **Mapping:** Vector Maps · Spatial Indexing · Offline Routing
+
+<br>
+<br>
+
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=jgauchia%2Ficenav-v3&type=date&legend=top-left">

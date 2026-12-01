@@ -12,6 +12,15 @@
 <a href="https://www.buymeacoffee.com/jgauchia" target="_blank" title="buymeacoffee">  <img src="https://iili.io/JIYMmUN.gif"  alt="buymeacoffee-animated-badge" style="width: 160px;"></a>
 </div>
 
+## About
+
+Building an open-source offline navigation ecosystem combining
+ESP32 embedded hardware, GPS/GNSS technology and OpenStreetMap data.
+
+The goal is to make standalone GPS navigation more accessible
+through open-source hardware and software.
+
+<br>
 
 ## Currently Working On
 

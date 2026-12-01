@@ -34,7 +34,23 @@ through open-source hardware and software.
 ![IceNav Ecosystem](assets/icenav-ecosystem.svg)
 
 <br>
+
+## IceNav in Action
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jgauchia/IceNav-v3/devel/images/dev/splash2.png" width="32%" alt="IceNav splash screen">
+  <img src="https://raw.githubusercontent.com/jgauchia/IceNav-v3/devel/images/dev/climb.png" width="32%" alt="IceNav 3D map and climb analyzer">
+  <img src="https://raw.githubusercontent.com/jgauchia/IceNav-v3/devel/images/dev/compass.png" width="32%" alt="IceNav compass navigation">
+</p>
+
+<p align="center">
+  <a href="https://github.com/jgauchia/IceNav-v3">
+    Explore IceNav-v3 →
+  </a>
+</p>
+
 <br>
+
 
 ## Roadmap & Community
 

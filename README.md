@@ -1,13 +1,10 @@
-
-
-
-<div align="center">
+ <div align="center">
 <p>
-<img src="https://img.shields.io/twitter/follow/nam3ci?style=flat&logo=x" alt="X  Follow" />
+<img src="https://img.shields.io/twitter/follow/nam3ci?style=flat&logo=x" alt="X Follow" />
 <img src="https://img.shields.io/github/followers/jgauchia?style=flat&logo=github" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/jgauchia?affiliations=OWNER&style=flat&logo=github" alt="GitHub User's stars" />
-<img src="https://komarev.com/ghpvc/?username=jgauchia&color=orange&base=1000" alt="ViewCount" />
-<img src="https://img.shields.io/maintenance/yes/2099" alt="Maintenance" />
+<img src="https://komarev.com/ghpvc/?username=jgauchia&color=orange&base=1000" alt="Profile views" />
+<img src="https://img.shields.io/maintenance/yes/2099" alt="Maintained" />
 </p>
 </div>
 
@@ -15,10 +12,11 @@
 <a href="https://www.buymeacoffee.com/jgauchia" target="_blank" title="buymeacoffee">  <img src="https://iili.io/JIYMmUN.gif"  alt="buymeacoffee-animated-badge" style="width: 160px;"></a>
 </div>
 
+
 ## Currently Working On
 
-- **[IceNav-v3](https://github.com/jgauchia/IceNav-v3)** — Developing and optimizing the offline GPS navigation system for ESP32. Follow the [devel branch](https://github.com/jgauchia/IceNav-v3/tree/devel) for the latest updates.
-- **[Tile-Generator](https://github.com/jgauchia/Tile-Generator)** — Improving the OpenStreetMap processing and routing tools that support the IceNav ecosystem.
+- **[IceNav-v3](https://github.com/jgauchia/IceNav-v3)** — Open-source offline GPS navigation system for ESP32. Follow the [devel branch](https://github.com/jgauchia/IceNav-v3/tree/devel) for the latest updates.
+- **[Tile-Generator](https://github.com/jgauchia/Tile-Generator)** — C++ toolkit for OpenStreetMap processing, vector map generation and offline routing.
 
 <br>
 
@@ -40,9 +38,9 @@
 ## Star History
 
 <a href="https://www.star-history.com/?repos=jgauchia%2Ficenav-v3&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&legend=top-left" />
- </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jgauchia/icenav-v3&type=date&legend=top-left" />
+</picture>
 </a>

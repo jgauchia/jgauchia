@@ -25,6 +25,13 @@
 > Any help, support, sponsorship, etc... is always welcome :wink:
 
 
+
+## IceNav Ecosystem
+
+![IceNav Ecosystem](assets/icenav-ecosystem.svg)
+
+
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=jgauchia%2Ficenav-v3&type=date&legend=top-left">

@@ -15,16 +15,15 @@
 <a href="https://www.buymeacoffee.com/jgauchia" target="_blank" title="buymeacoffee">  <img src="https://iili.io/JIYMmUN.gif"  alt="buymeacoffee-animated-badge" style="width: 160px;"></a>
 </div>
 
-#
->[!TIP]
->- :satellite: I’m currently working on [IceNav-v3](https://github.com/jgauchia/IceNav-v3) and [Tile-Generator](https://github.com/jgauchia/Tile-Generator), please visit [devel branch](https://github.com/jgauchia/IceNav-v3/tree/devel) for updates!
->- :exclamation: Please keep in mind [IceNav roadmap](https://github.com/users/jgauchia/projects/3) for new updates.
->- :bulb: If you have any questions, suggestions or ideas, you can leave them in [discussions](https://github.com/jgauchia/IceNav-v3/discussions)
+## Currently Working On
 
-> [!NOTE]
-> Any help, support, sponsorship, etc... is always welcome :wink:
+- **[IceNav-v3](https://github.com/jgauchia/IceNav-v3)** — Developing and optimizing the offline GPS navigation system for ESP32. Follow the [devel branch](https://github.com/jgauchia/IceNav-v3/tree/devel) for the latest updates.
+- **[Tile-Generator](https://github.com/jgauchia/Tile-Generator)** — Improving the OpenStreetMap processing and routing tools that support the IceNav ecosystem.
 
+## Roadmap & Community
 
+- **[IceNav Roadmap](https://github.com/users/jgauchia/projects/3)** — Follow planned features and upcoming developments.
+- **[IceNav Discussions](https://github.com/jgauchia/IceNav-v3/discussions)** — Questions, suggestions, ideas or feedback are always welcome.
 
 ## IceNav Ecosystem
 

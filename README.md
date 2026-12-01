@@ -20,16 +20,22 @@
 - **[IceNav-v3](https://github.com/jgauchia/IceNav-v3)** — Developing and optimizing the offline GPS navigation system for ESP32. Follow the [devel branch](https://github.com/jgauchia/IceNav-v3/tree/devel) for the latest updates.
 - **[Tile-Generator](https://github.com/jgauchia/Tile-Generator)** — Improving the OpenStreetMap processing and routing tools that support the IceNav ecosystem.
 
-## Roadmap & Community
-
-- **[IceNav Roadmap](https://github.com/users/jgauchia/projects/3)** — Follow planned features and upcoming developments.
-- **[IceNav Discussions](https://github.com/jgauchia/IceNav-v3/discussions)** — Questions, suggestions, ideas or feedback are always welcome.
+<br>
 
 ## IceNav Ecosystem
 
 ![IceNav Ecosystem](assets/icenav-ecosystem.svg)
 
+<br>
+<br>
 
+## Roadmap & Community
+
+- **[IceNav Roadmap](https://github.com/users/jgauchia/projects/3)** — Follow planned features and upcoming developments.
+- **[IceNav Discussions](https://github.com/jgauchia/IceNav-v3/discussions)** — Questions, suggestions, ideas or feedback are always welcome.
+
+<br>
+<br>
 
 ## Star History
 
